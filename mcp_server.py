@@ -2,9 +2,9 @@
 import subprocess
 import sys
 
-from mcp.server.fastmcp import FastMCP
+from mcp.server.mcpserver import MCPServer
 
-mcp = FastMCP("Minimal Desktop Assistant")
+mcp = MCPServer("Minimal Desktop Assistant")
 
 # Ensure the Accessibility bus is active (suppress all output to prevent stdio corruption)
 try:
