@@ -135,7 +135,7 @@ PYTHON_PACKAGES=(
     "pyaudio"
     "faster-whisper"
     "piper-tts"
-    "mcp"
+    "mcp>=2.0.0"
     "torch"
     "torchaudio"
     "numpy"
