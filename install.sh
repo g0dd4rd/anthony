@@ -31,6 +31,8 @@ pkg_name() {
         vulkan-headers:opensuse)      echo "vulkan-devel" ;;
         vulkan-loader-devel:ubuntu)   echo "libvulkan-dev" ;;
         vulkan-loader-devel:opensuse) echo "" ;;
+        python3-venv:fedora)          echo "" ;;
+        python3-venv:opensuse)        echo "" ;;
         *)                            echo "$1" ;;
     esac
 }
@@ -128,7 +130,7 @@ print_header "Step 1: Installing System Packages"
 
 print_step "Checking for required system packages..."
 
-REQUIRED_PACKAGES=(git gcc make alsa-utils portaudio-devel python3-devel pipewire-utils playerctl espeak-ng at-spi2-core python3-gobject)
+REQUIRED_PACKAGES=(git gcc make alsa-utils portaudio-devel python3-devel python3-venv pipewire-utils playerctl espeak-ng at-spi2-core python3-gobject)
 
 PACKAGES_TO_INSTALL=()
 for pkg in "${REQUIRED_PACKAGES[@]}"; do
