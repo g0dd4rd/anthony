@@ -20,7 +20,7 @@ esac
 
 pkg_name() {
     case "$1:$DISTRO" in
-        portaudio-devel:ubuntu)       echo "libportaudio-dev" ;;
+        portaudio-devel:ubuntu)       echo "portaudio19-dev" ;;
         python3-devel:ubuntu)         echo "python3-dev" ;;
         python3-devel:opensuse)       echo "python3$(python3 --version | grep -oP '3\.\K[0-9]+')-devel" ;;
         python3-gobject:ubuntu)       echo "python3-gi" ;;
